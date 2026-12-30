@@ -1,0 +1,9 @@
+# Repo ini awam. Hanya fail di bawah boleh dihantar; fail lain diabaikan.
+*
+!.gitignore
+!.nojekyll
+!index.html
+!manifest.json
+!sw.js
+!ikon/
+!ikon/*.png
